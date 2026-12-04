@@ -21,6 +21,8 @@ The lab contains:
 - Windows Server monitoring and Event Viewer
 - Windows Server remote administration with PowerShell Remoting
 - Windows Server maintenance and health verification
+- Active Directory user provisioning with PowerShell
+
 
 
 Domain:
@@ -159,6 +161,30 @@ Covers:
 - DNS health testing with `dcdiag`
 - domain controller health diagnostics
 
+
+### 11. Active Directory User Provisioning with PowerShell
+
+[Active Directory User Provisioning with PowerShell](powershell-ad-user-creation.md)
+
+Covers:
+
+- Active Directory PowerShell module
+- interactive user account creation
+- automatic username generation
+- secure password input with SecureString
+- PowerShell variables and hashtables
+- parameter splatting
+- Organizational Unit placement
+- PowerShell syntax and parameter troubleshooting
+- Active Directory account and password verification
+- Windows 11 domain user authentication
+- reusable PowerShell scripts
+
+PowerShell script:
+
+[New-LabADUser.ps1](scripts/New-LabADUser.ps1)
+
+
 ## Current Architecture
 
 ```text
@@ -178,3 +204,9 @@ Covers:
                     Windows 11 Pro
                          │
                 KSTANLAB\anna.zollinger
+
+
+
+
+```
+
