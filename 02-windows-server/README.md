@@ -185,6 +185,18 @@ PowerShell script:
 [New-LabADUser.ps1](scripts/New-LabADUser.ps1)
 
 
+
+### 12. Bulk Active Directory User Provisioning
+
+- Automated the creation of 30 AD user accounts using PowerShell and CSV.
+- Implemented automatic username generation and duplicate detection.
+- Verified account properties and account status.
+- Tested repeated script execution without creating duplicate accounts.
+
+[View Lab Documentation](powershell-bulk-ad-user-creation.md)
+
+
+
 ## Current Architecture
 
 ```text
