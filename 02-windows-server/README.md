@@ -197,6 +197,17 @@ PowerShell script:
 
 
 
+### 13. Centralized Software Deployment Using Group Policy
+
+- Configured centralized MSI software distribution on DC01.
+- Managed software deployment through Group Policy.
+- Verified four applied software policies and installed applications.
+
+[View Lab Documentation](gpo-software-deployment.md)
+
+
+
+
 ## Current Architecture
 
 ```text
