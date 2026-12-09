@@ -196,6 +196,17 @@ PowerShell script:
 [View Lab Documentation](powershell-bulk-ad-user-creation.md)
 
 
+## Active Directory Security Group Automation
+
+- Automated department-based security group creation.
+- Assigned 30 users to five global security groups.
+- Implemented duplicate detection.
+- Verified group memberships and repeatable script execution.
+
+[Lab Documentation](powershell-ad-group-automation.md) |
+[PowerShell Script](scripts/New-ADDepartmentGroups.ps1)
+
+
 
 ### 13. Centralized Software Deployment Using Group Policy
 
@@ -204,6 +215,8 @@ PowerShell script:
 - Verified four applied software policies and installed applications.
 
 [View Lab Documentation](gpo-software-deployment.md)
+
+
 
 
 
