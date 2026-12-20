@@ -55,3 +55,17 @@ For each project I follow this workflow:
 6. Document the solution
 7. Commit the changes to Git
 8. Push the changes to GitHub
+
+### Phase 05 - Proxmox Infrastructure (In Progress)
+
+Migration of an existing KVM/libvirt homelab to a dedicated Proxmox VE server.
+
+- Infrastructure and virtual disk inventory
+- Virtual machine configuration export
+- QCOW2 disk corruption diagnosis and recovery
+- UEFI and TPM state preservation
+- Windows filesystem and Active Directory verification
+- Virtual machine migration and backup planning
+
+[View Phase 05 Documentation](05-proxmox-infrastructure/README.md)
+
